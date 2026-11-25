@@ -1,0 +1,76 @@
+/* Operando Ando: acero frío y grafito. El color solo codifica información:
+   uno por parcial (azul, violeta, verde azulado, rosa; ámbar el final) y uno por proceso en los simuladores.
+   IBM Plex, la familia de la casa que hizo el OS/360: Condensed para títulos, Sans para leer, Mono para código y terminal. */
+:root {
+  --fondo: #e9ecf0;
+  --superficie: #f8f9fb;
+  --superficie-2: #dde2e8;
+  --tinta: #141820;
+  --tinta-2: #343b49;
+  --tenue: #586072;
+  --linea: #c9d0da;
+  --ok: #17794f; --ok-suave: #dcf0e5;
+  --aviso: #935400; --aviso-suave: #f7e9cf;
+  --error: #bb2530; --error-suave: #fae1e2;
+  --codigo-fondo: #e1e5eb; --codigo-tinta: #1b2130;
+  --term-fondo: #11151c; --term-tinta: #d5dde8; --term-acento: #86d6a8;
+  --sobre-acento: #fff;
+
+  /* Parciales */
+  --p1: #2154c2; --p1-suave: #dbe5f9;
+  --p2: #7a3fc4; --p2-suave: #ebe1f8;
+  --p3: #0b7a73; --p3-suave: #d5eeeb;
+  --p4: #b4235a; --p4-suave: #f8dfe8;
+  --pf: #a8500a; --pf-suave: #f7e6d2;
+  --acento: var(--p1); --acento-suave: var(--p1-suave);
+
+  /* Procesos en los simuladores (.pc0 … .pc7) */
+  --pc0: #2f6fdf; --pc1: #d9580d; --pc2: #2b8a46; --pc3: #9c36b5; --pc4: #c2255c; --pc5: #0b7285; --pc6: #a07c00; --pc7: #5f3dc4;
+
+  --f-titulo: 'IBM Plex Sans Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --f-texto: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Escala 1.25 sobre 17 px */
+  --t--2: .72rem; --t--1: .85rem; --t-0: 1.0625rem; --t-1: 1.33rem; --t-2: 1.66rem; --t-3: 2.07rem; --t-4: clamp(2.2rem, 1.6rem + 3vw, 3.2rem); --t-5: clamp(2.6rem, 1.4rem + 6vw, 5.2rem);
+  --e-1: .25rem; --e-2: .5rem; --e-3: .75rem; --e-4: 1rem; --e-5: 1.5rem; --e-6: 2rem; --e-7: 3rem; --e-8: 4.5rem;
+  --r-1: 4px; --r-2: 8px; --r-3: 14px;
+  --sombra: 0 1px 0 rgba(20, 24, 32, .04), 0 10px 28px -18px rgba(20, 24, 32, .35);
+  --barra: 56px;
+  --dock: 64px;
+  --lateral: 300px;
+  --medida: 68ch;
+  --margen: 16px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --fondo: #0f1218; --superficie: #171b23; --superficie-2: #222834; --tinta: #e4e8ef; --tinta-2: #c3cad5; --tenue: #8f98a8; --linea: #2d3441;
+    --ok: #4cc38a; --ok-suave: #13281e; --aviso: #eeb14d; --aviso-suave: #2d2412; --error: #ff7b7f; --error-suave: #331719;
+    --codigo-fondo: #0b0e13; --codigo-tinta: #dde3ec; --term-fondo: #080a0e; --sobre-acento: #0f1218;
+    --p1: #7ea6ff; --p1-suave: #17233f; --p2: #b892ff; --p2-suave: #261c3e; --p3: #45cfc2; --p3-suave: #0f2e2b; --p4: #ff7eaa; --p4-suave: #3a1727; --pf: #f2a552; --pf-suave: #33240f;
+    --pc0: #6aa1ff; --pc1: #ff922b; --pc2: #69db7c; --pc3: #da77f2; --pc4: #f783ac; --pc5: #3bc9db; --pc6: #ffd43b; --pc7: #9775fa;
+    --sombra: 0 1px 0 rgba(0, 0, 0, .3), 0 12px 30px -16px rgba(0, 0, 0, .7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --fondo: #0f1218; --superficie: #171b23; --superficie-2: #222834; --tinta: #e4e8ef; --tinta-2: #c3cad5; --tenue: #8f98a8; --linea: #2d3441;
+  --ok: #4cc38a; --ok-suave: #13281e; --aviso: #eeb14d; --aviso-suave: #2d2412; --error: #ff7b7f; --error-suave: #331719;
+  --codigo-fondo: #0b0e13; --codigo-tinta: #dde3ec; --term-fondo: #080a0e; --sobre-acento: #0f1218;
+  --p1: #7ea6ff; --p1-suave: #17233f; --p2: #b892ff; --p2-suave: #261c3e; --p3: #45cfc2; --p3-suave: #0f2e2b; --p4: #ff7eaa; --p4-suave: #3a1727; --pf: #f2a552; --pf-suave: #33240f;
+  --pc0: #6aa1ff; --pc1: #ff922b; --pc2: #69db7c; --pc3: #da77f2; --pc4: #f783ac; --pc5: #3bc9db; --pc6: #ffd43b; --pc7: #9775fa;
+  --sombra: 0 1px 0 rgba(0, 0, 0, .3), 0 12px 30px -16px rgba(0, 0, 0, .7);
+  color-scheme: dark;
+}
+
+/* El acento sigue al parcial: el de la página (body) o el de cada bloque (data-u) */
+body[data-unit='p2'], [data-u='p2'] { --acento: var(--p2); --acento-suave: var(--p2-suave); }
+body[data-unit='p3'], [data-u='p3'] { --acento: var(--p3); --acento-suave: var(--p3-suave); }
+body[data-unit='p4'], [data-u='p4'] { --acento: var(--p4); --acento-suave: var(--p4-suave); }
+body[data-unit='final'], [data-u='final'] { --acento: var(--pf); --acento-suave: var(--pf-suave); }
+[data-u='p1'] { --acento: var(--p1); --acento-suave: var(--p1-suave); }
+
+@media (min-width: 768px) { :root { --margen: 32px; --t-0: 1.09rem; } }
+@media (min-width: 1024px) { :root { --margen: 48px; } }

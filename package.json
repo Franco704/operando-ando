@@ -1,0 +1,6 @@
+{
+  "name": "operando-ando",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/so.test.js && node tests/content.test.js --strict" }
+}

@@ -1,8 +1,6 @@
 // Pruebas de los algoritmos contra los ejemplos de Silberschatz y de las diapositivas. Uso: node tests/so.test.js
-const assert = require('assert');
-global.window = { GUIDE: { h: { num: (v) => String(v) } } };
-require('../js/labs/so.js');
-const so = window.GUIDE.so;
+import assert from 'node:assert';
+import * as so from '../src/algoritmos/so.js';
 const near = (a, b) => assert(Math.abs(a - b) < 1e-9, `${a} != ${b}`);
 
 // Planificación (Silberschatz 5.3): P1 24, P2 3, P3 3 en FCFS -> espera media 17; RR q=4 -> 5,66

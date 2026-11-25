@@ -18,9 +18,27 @@ Contenido:
 
 Sitio en GitHub Pages: [franco704.github.io/operando-ando](https://franco704.github.io/operando-ando/)
 
-No necesita instalación: es HTML, CSS y JavaScript. Abrí `index.html`. El progreso se guarda en el navegador.
+No necesita instalación ni compilación: es HTML, CSS y JavaScript con módulos ES. Como los navegadores no cargan módulos desde `file://`, para verla en tu compu levantá un servidor estático en la carpeta (por ejemplo `python3 -m http.server`) y abrí `http://localhost:8000`. El progreso se guarda en el navegador.
 
-Pruebas: `node tests/so.test.js` (los algoritmos contra los ejemplos de Silberschatz y de las diapositivas: planificación, sustitución de páginas, disco, banquero, ajustes, paginación, fork, permisos) y `node tests/content.test.js --strict` (estructura del contenido, que cada abierta acepte su respuesta y que la correcta no sea casi siempre la opción más larga).
+## Cómo está organizado
+
+La estructura cuenta de qué trata la materia (arquitectura *screaming*):
+
+```
+index.html            armazón: barra, índice, dock inferior en móvil
+src/main.js           raíz de composición: rutas por hash y vistas
+src/temario/          lecciones por parcial (primer-parcial/ … cuarto-parcial/), catálogo de parciales y módulos, ayudantes de redacción
+src/laboratorios/     terminal simulada, simuladores (planificación, páginas, disco, banquero, …) y laboratorios genéricos
+src/algoritmos/       los algoritmos de la materia, puros y probados (so.js)
+src/estudio/          progreso, opción múltiple, abiertas, machete y otras guías
+src/vistas/           inicio, lección, cuestionarios y simulacros, recursos (laboratorios, machete, videos)
+src/ui/ src/nucleo/   armazón, íconos, marcos de avance; DOM, almacenamiento y rutas
+styles/               tokens, base, armazón, contenido, estudio, laboratorios, vistas y animaciones
+```
+
+El diseño es *mobile-first*: en el celular todo se alcanza desde el dock inferior (Inicio, Índice, Labs, Simulacro, Repasar) y el índice completo con buscador; desde 1024 px el índice queda fijo y las herramientas pasan a la barra superior.
+
+Pruebas (`npm test` corre las dos): `node tests/so.test.js` (los algoritmos contra los ejemplos de Silberschatz y de las diapositivas: planificación, sustitución de páginas, disco, banquero, ajustes, paginación, fork, permisos) y `node tests/content.test.js --strict` (estructura del contenido, que cada abierta acepte su respuesta y que la correcta no sea casi siempre la opción más larga).
 
 ## Notas sobre el material
 

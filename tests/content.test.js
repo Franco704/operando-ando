@@ -1,11 +1,9 @@
 // Autocomprobación del contenido: carga todos los temas y valida su estructura. Uso: node tests/content.test.js
-const assert = require('assert');
-const fs = require('fs');
-const path = require('path');
-global.window = {};
-const files = ['content/_helpers', 'labs/core', 'labs/so', 'labs/labs', 'labs/shell', ...fs.readdirSync(path.join(__dirname, '../js/content')).filter((f) => /^\d\d-.*\.js$/.test(f)).sort().map((f) => `content/${f.slice(0, -3)}`), 'content/formulas'];
-files.forEach((f) => fs.existsSync(path.join(__dirname, `../js/${f}.js`)) && require(`../js/${f}.js`));
-const { LESSONS, MODULES, LABS, FORMULAS = [], st } = window.GUIDE;
+import assert from 'node:assert';
+import { LECCIONES as LESSONS, MODULOS as MODULES } from '../src/temario/indice.js';
+import { LABORATORIOS as LABS } from '../src/laboratorios/indice.js';
+import { MACHETE as FORMULAS } from '../src/estudio/machete.js';
+import * as st from '../src/algoritmos/so.js';
 const ids = new Set();
 for (const l of LESSONS) {
   assert(!ids.has(l.id), `id repetido ${l.id}`); ids.add(l.id);
