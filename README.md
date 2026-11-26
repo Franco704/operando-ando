@@ -55,6 +55,7 @@ Pruebas (`npm test` corre las dos): `node tests/so.test.js` (los algoritmos cont
 ### 2.º año
 
 - [Integrando Ando](https://franco704.github.io/integrando-ando/): Análisis Matemático II ([repositorio](https://github.com/Franco704/integrando-ando))
+- [Induciendo Ando](https://franco704.github.io/induciendo-ando/): Física II ([repositorio](https://github.com/Franco704/induciendo-ando))
 
 ### 3.er año
 
