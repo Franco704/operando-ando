@@ -7,7 +7,7 @@ import { montarArmazon, pintarIndice, cerrarMenu, enfocarBusqueda } from './ui/a
 import { vistaInicio } from './vistas/inicio.js';
 import { vistaLeccion } from './vistas/leccion.js';
 import { vistaCuestionarioModulo, vistaSimulacro, vistaRepaso, vistaAbiertas } from './vistas/cuestionarios.js';
-import { vistaLaboratorios, vistaMachete, vistaVideos } from './vistas/recursos.js';
+import { vistaLaboratorios, vistaMachete, vistaVideos, vistaApuntes } from './vistas/recursos.js';
 
 const main = $('#principal');
 montarArmazon();
@@ -29,6 +29,7 @@ async function resolver() {
   else if (raiz === 'abiertas') vistaAbiertas(main, arg);
   else if (raiz === 'laboratorios') vistaLaboratorios(main);
   else if (raiz === 'machete') vistaMachete(main);
+  else if (raiz === 'apuntes') vistaApuntes(main);
   else if (raiz === 'videos') vistaVideos(main, arg);
   else vistaInicio(main);
   document.body.dataset.view = raiz && idx === -1 ? raiz : idx !== -1 ? 'leccion' : 'inicio';

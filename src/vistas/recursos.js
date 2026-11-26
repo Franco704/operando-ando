@@ -1,4 +1,4 @@
-// Recursos para el parcial: todos los laboratorios, el machete y los videos de resumen.
+// Recursos para el parcial: todos los laboratorios, el machete, los apuntes compartidos y los videos de resumen.
 import { $, irA } from '../nucleo/dom.js';
 import { PARCIALES, MODULOS, LECCIONES, modulo, leccionesDe } from '../temario/indice.js';
 import { montarLaboratorio } from '../laboratorios/indice.js';
@@ -39,6 +39,23 @@ export function vistaMachete(main) {
       </section>`).join('')}
     </article>`;
   activarSaltos(main);
+}
+
+// Apuntes en PDF que compartieron otros estudiantes (se sirven tal cual desde apuntes/)
+const APUNTES = [
+  ['apuntes/juana-vicente-teoria-2025.pdf', 'Sistemas Operativos: teoría', '126 páginas. La teoría de la cursada clase por clase, del arranque de la PC a los sistemas de archivos.', '7,2 MB'],
+  ['apuntes/juana-vicente-resumen-2025.pdf', 'SO25: resumen', '28 páginas. Resumen para los parciales, empezando por los conceptos del TP 0.', '1,2 MB'],
+];
+
+export function vistaApuntes(main) {
+  document.title = 'Apuntes, Operando Ando';
+  main.innerHTML = `
+    <article class="lesson apuntes">
+      <h1>Apuntes de Juana Vicente</h1>
+      <p class="tldr">Los apuntes que armó <b>Juana Vicente</b> cursando Sistemas Operativos en 2025 y que compartió para esta guía. ¡Gracias, Juana!</p>
+      <p class="note warn">Son de la cursada <b>2025</b>: el programa, el orden de las clases o lo que entra en cada parcial pueden haber cambiado. Ante cualquier diferencia, valen las diapositivas de la cátedra 2026 y las lecciones de la guía.</p>
+      <ul class="guias">${APUNTES.map(([h, t, d, peso]) => `<li><a href="${h}" target="_blank" rel="noopener"><b>${t}</b><span>${d}</span></a><a class="guia-repo" href="${h}" download>Descargar PDF (${peso})</a></li>`).join('')}</ul>
+    </article>`;
 }
 
 // #/videos o #/videos/<lección>: todos de corrido, agrupados por parcial
