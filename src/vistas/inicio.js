@@ -95,7 +95,7 @@ export function vistaInicio(main) {
             ['#/abiertas', 'abiertas', 'Preguntas abiertas', 'Respondés con tus palabras y se corrige por conceptos.'],
             ['#/laboratorios', 'lab', 'Laboratorios', `Los ${nLabs} juntos: terminal, planificador, semáforos, banquero, memoria y disco.`],
             ['#/machete', 'machete', 'Machete', 'Comandos, llamadas al sistema, listas y cuentas para memorizar.'],
-            ['#/apuntes', 'apuntes', 'Apuntes de Juana Vicente', 'Teoría y resumen en PDF de la cursada 2025.'],
+            ['#/apuntes', 'apuntes', 'Apuntes de compañeros', 'Teoría y resúmenes en PDF de Juana Vicente y Malena Musumeci.'],
             ['#/repaso', 'repasar', 'Repasar', 'Las preguntas que fallaste, hasta que las aciertes.'],
           ].map(([h, i, t, d]) => `<li><a href="${h}">${icono(i, 22)}<span><b>${t}</b>${d}</span></a></li>`).join('')}
         </ul>
