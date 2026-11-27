@@ -11,9 +11,10 @@ import p3c from './tercer-parcial/memoria.js';
 import p4a from './cuarto-parcial/memoria-virtual.js';
 import p4b from './cuarto-parcial/entrada-salida-y-almacenamiento.js';
 import p4c from './cuarto-parcial/archivos-y-seguridad.js';
+import p4d from './cuarto-parcial/parciales-anteriores.js';
 
 export { PARCIALES, MODULOS };
-export const LECCIONES = [p1a, p1b, p1c, p2a, p2b, p3a, p3b, p3c, p4a, p4b, p4c].flat();
+export const LECCIONES = [p1a, p1b, p1c, p2a, p2b, p3a, p3b, p3c, p4a, p4b, p4c, p4d].flat();
 
 // Todas las preguntas con id estable (lección:índice y lección:oN): el progreso guardado depende de estos ids.
 export const PREGUNTAS = LECCIONES.flatMap((l) => (l.quiz || []).map((q, i) => ({ ...q, id: `${l.id}:${i}`, lesson: l, module: l.module })));

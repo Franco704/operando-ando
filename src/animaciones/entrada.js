@@ -28,6 +28,7 @@ import { LECCIONES as LESSONS, MODULOS as MODULES, PARCIALES as UNITS } from '..
     almac: ['Cola de pedidos', 'Planificar', 'Brazo', 'Sector', 'RAID'],
     sa: ['Ruta', 'Directorio', 'Inodo', 'Bloques', 'Datos'],
     seguridad: ['Usuario', 'Grupo', 'Otros', 'rwx', 'chmod'],
+    anteriores: ['Leer las cuatro', 'Descartar', 'Una palabra cambiada', 'Marcar'],
   };
 
   // trap = la confusión típica del tema
@@ -55,6 +56,7 @@ import { LECCIONES as LESSONS, MODULOS as MODULES, PARCIALES as UNITS } from '..
     almac: 'SSTF puede causar <b>inanición</b>. LOOK no llega a los extremos. RAID 0 <b>no</b> tiene redundancia; RAID 5 usa n − 1 discos.',
     sa: 'El directorio <b>no contiene</b> archivos: es una lista de enlaces duros. El nombre <b>no</b> está en el inodo. Un enlace duro no cruza SA.',
     seguridad: 'Borrar un archivo depende del permiso <b>w del directorio</b>. Solo <b>root</b> puede hacer chown. Para tres niveles de acceso hace falta una <b>ACL</b>.',
+    anteriores: 'Las opciones falsas son la correcta con <b>una palabra cambiada</b>: secundario/RAM, trabajo/residente, crece/disminuye, duro/simbólico.',
   };
 
   // Un SVG de 150×120 por tema, armado con unas pocas plantillas. Sin animación (reduced-motion) cada uno queda legible.

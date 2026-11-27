@@ -1,4 +1,5 @@
 // Raíz de composición: conecta el armazón, las rutas y las vistas.
+import './nucleo/actualizar.js'; // primero: su hashchange recarga antes de pintar una vista vieja
 import { $ } from './nucleo/dom.js';
 import { rutaActual } from './nucleo/router.js';
 import { LECCIONES, modulo } from './temario/indice.js';

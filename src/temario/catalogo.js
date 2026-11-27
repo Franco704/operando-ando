@@ -33,4 +33,5 @@
     { id: 'almac', unit: 'p4', tag: 'Cap. 12', title: 'Almacenamiento masivo', stop: 'RAID', blurb: 'HDD, formato de bajo nivel, SSD, ópticos y cintas, conexión al host, NAS y SAN, planificación de disco y RAID 0, 1, 1+0 y 5' },
     { id: 'sa', unit: 'p4', tag: 'Caps. 11 y 10 · TP 11', title: 'Sistemas de archivos y archivos', stop: 'inodo', blurb: 'formateo, sectores y bloques, SA virtual, asignación contigua, enlazada, FAT e indexada, inodo, directorios, enlaces, rutas y montaje' },
     { id: 'seguridad', unit: 'p4', tag: 'TP 12 · 10.6', title: 'Protección y seguridad', stop: 'rwx', blurb: 'usuarios y grupos, /etc/passwd y shadow, permisos rwx en archivos y directorios, chmod, chown, sticky bit, SUID, SGID, ACL y desborde de buffer' },
+    { id: 'anteriores', unit: 'p4', tag: 'Parciales 2022 y 2023', title: 'Parciales anteriores', stop: '2023', blurb: 'preguntas de los cuartos parciales 2022 y 2023 que siguen entrando en 2026: memoria virtual, E/S, almacenamiento, archivos y protección' },
   ];

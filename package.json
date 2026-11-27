@@ -2,5 +2,5 @@
   "name": "operando-ando",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node tests/so.test.js && node tests/content.test.js --strict" }
+  "scripts": { "test": "node tools/version.mjs && node tests/so.test.js && node tests/content.test.js --strict" }
 }
