@@ -10,9 +10,9 @@ Guía de estudio de **Sistemas Operativos 2026 (UTN-FRT, Ingeniería en Sistemas
 
 Contenido:
 
-- 62 lecciones en 24 módulos, con glifo animado por tema y pantalla de entrada con la confusión típica del parcial.
+- 66 lecciones en 27 módulos, con glifo animado por tema y pantalla de entrada con la confusión típica del parcial.
 - 47 laboratorios interactivos: una **terminal simulada** (sistema de archivos con inodos, enlaces y permisos; procesos con señales, `jobs`, `fg` y `bg`), simulador de **planificación de CPU** con diagrama de Gantt (FCFS, SJF, SRTF, prioridades, Round Robin), diagrama de **estados** de un proceso, contador de procesos con **fork()**, **intercalado de instrucciones** con semáforos (carreras, sección crítica, abrazo mortal de lápiz y papel), **algoritmo del banquero**, primer, mejor y peor ajuste, traducción de direcciones y TLB, **sustitución de páginas** (FIFO, óptimo, LRU, anomalía de Belady), **planificación de disco** (FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK), RAID, inodos, `chmod` y la caché al recorrer una matriz.
-- 412 preguntas de opción múltiple armadas como las del parcial (71 sacadas de los cuartos parciales 2022 y 2023, repartidas en el parcial que hoy les corresponde): las opciones incorrectas son confusiones reales y la correcta no se delata por el largo (una prueba automática lo controla). Más 42 preguntas abiertas corregidas al instante, para el final escrito.
+- 561 preguntas de opción múltiple armadas como las del parcial (unas 220 sacadas de parciales 2020 a 2025, cada una en el parcial que hoy le corresponde, con un módulo “Parciales anteriores” en cada uno y las respuestas revisadas): las opciones incorrectas son confusiones reales y la correcta no se delata por el largo (una prueba automática lo controla). Más 42 preguntas abiertas corregidas al instante, para el final escrito.
 - 80 ejercicios resueltos de los TP 1 a 12.
 - Apuntes en PDF de **Juana Vicente** (teoría y resumen de la cursada 2025), en `apuntes/` y en la página *Apuntes*. ¡Gracias, Juana! Son de 2025: ante diferencias valen las diapositivas 2026.
 - Cuestionario por módulo, simulacro de cada parcial y del final, repaso de lo fallado, página con todos los laboratorios y un machete por parcial.

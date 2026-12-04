@@ -1,5 +1,5 @@
 {
- "v": "47a278adaaaa",
+ "v": "bc0c68e8973e",
  "files": [
   "index.html",
   "src/algoritmos/so.js",
@@ -28,12 +28,15 @@
   "src/temario/primer-parcial/consola-y-c.js",
   "src/temario/primer-parcial/el-so-y-el-arranque.js",
   "src/temario/primer-parcial/hardware-y-api.js",
+  "src/temario/primer-parcial/parciales-anteriores.js",
   "src/temario/redaccion.js",
   "src/temario/segundo-parcial/llamadas-y-estructura.js",
+  "src/temario/segundo-parcial/parciales-anteriores.js",
   "src/temario/segundo-parcial/procesos.js",
   "src/temario/tercer-parcial/concurrencia-y-abrazo-mortal.js",
   "src/temario/tercer-parcial/hilos-y-planificacion.js",
   "src/temario/tercer-parcial/memoria.js",
+  "src/temario/tercer-parcial/parciales-anteriores.js",
   "src/ui/armazon.js",
   "src/ui/iconos.js",
   "src/ui/marcos.js",

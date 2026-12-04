@@ -30,6 +30,7 @@ import { LECCIONES as LESSONS, MODULOS as MODULES, PARCIALES as UNITS } from '..
     seguridad: ['Usuario', 'Grupo', 'Otros', 'rwx', 'chmod'],
     anteriores: ['Leer las cuatro', 'Descartar', 'Una palabra cambiada', 'Marcar'],
   };
+  PIPES.anteriores1 = PIPES.anteriores2 = PIPES.anteriores3 = PIPES.anteriores;
 
   // trap = la confusión típica del tema
   const TRAPS = {
@@ -58,6 +59,7 @@ import { LECCIONES as LESSONS, MODULOS as MODULES, PARCIALES as UNITS } from '..
     seguridad: 'Borrar un archivo depende del permiso <b>w del directorio</b>. Solo <b>root</b> puede hacer chown. Para tres niveles de acceso hace falta una <b>ACL</b>.',
     anteriores: 'Las opciones falsas son la correcta con <b>una palabra cambiada</b>: secundario/RAM, trabajo/residente, crece/disminuye, duro/simbólico.',
   };
+  TRAPS.anteriores1 = TRAPS.anteriores2 = TRAPS.anteriores3 = TRAPS.anteriores;
 
   // Un SVG de 150×120 por tema, armado con unas pocas plantillas. Sin animación (reduced-motion) cada uno queda legible.
   const d = (s) => `style="animation-delay:${s}s"`;
