@@ -56,7 +56,7 @@ Pruebas (`npm test` corre las dos): `node tests/so.test.js` (los algoritmos cont
 ### 1.er año
 
 - [Proyectando Ando](https://franco704.github.io/proyectando-ando/): Álgebra y Geometría Analítica ([repositorio](https://github.com/Franco704/proyectando-ando))
-- [Programando Ando](https://franco704.github.io/programando-ando/): Algoritmos y Estructuras de Datos ([repositorio](https://github.com/Franco704/programando-ando))
+- [Depurando Ando](https://franco704.github.io/depurando-ando/): Algoritmos y Estructuras de Datos ([repositorio](https://github.com/Franco704/depurando-ando))
 
 ### 2.º año
 
